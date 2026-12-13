@@ -10,7 +10,7 @@ The card includes a brief introduction, contact information, and interests.
 - **Contact Information**: Includes email and links to LinkedIn, Instagram, and GitHub profiles.
 
 ### Technologies Used
-- React
+- React and Vite
 - CSS
 
 ### How to Run
@@ -24,9 +24,10 @@ The card includes a brief introduction, contact information, and interests.
    ```
 3. Install dependencies:
    ```bash
-   npm install
+   npm ci
    ```
 4. Start the development server:
    ```bash
    npm start
    ```
+

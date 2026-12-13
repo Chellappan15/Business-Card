@@ -1,5 +1,5 @@
 import React from "react";
-import Contents from "./Header.js";
+import Contents from "./Header.jsx";
 
 function App() {
   return (

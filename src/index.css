@@ -1,222 +1,78 @@
-*{
-    padding: 0;
-    margin: 0;
-    color: white;
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #e8eae2;
+  color: #202c23;
+  font-family: "Segoe UI", sans-serif;
 }
 
-body{
-    background-color: #23252C;
+#root {
+  min-height: 100vh;
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+  padding: clamp(.75rem, 4vw, 4rem);
 }
 
-#root{
-    padding-bottom: 9px;
-    background-color: #23252C;
-    flex-direction: column;
-    display: flex;
-    justify-content: center;
-    align-items: center;
+.card {
+  width: min(100%, 60rem);
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  overflow: hidden;
+  border: 1px solid #ced4c7;
+  border-radius: 1.4rem;
+  background: #fffef8;
+  box-shadow: 0 1rem 3.5rem #23372318;
 }
 
-.fullContent{
-    border-radius: 20px;
-    margin-top: 8px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    background-color: #1A1B21;
-    width: 425px;
-    height: 770px;
+.portrait { position: relative; background: #374335; }
+.portrait img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 34%; }
+
+article { min-width: 0; padding: clamp(1.5rem, 4vw, 3.5rem); overflow-wrap: anywhere; }
+header { padding-bottom: 1.4rem; border-bottom: 1px solid #d8ddd1; }
+.role { margin: .55rem 0 1.2rem; font-size: 1.05rem; color: #4e624a; }
+h1 { margin: 0; font: normal clamp(2.5rem, 5vw, 4.4rem)/1.05 Georgia, serif; letter-spacing: -.055em; }
+h1 span { color: #698046; }
+h2 { margin: 0 0 .35rem; font: 600 1.13rem/1.4 "Segoe UI", sans-serif; }
+section { margin-top: 1.25rem; }
+section p { max-width: 50ch; margin: 0; font-size: 1rem; line-height: 1.65; color: #404c42; }
+
+a { color: inherit; text-decoration: none; }
+.email, nav a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .65rem;
+  min-height: 3rem;
+  border-radius: .65rem;
+  padding: .65rem 1rem;
+}
+.email { background: #294532; color: white; font-weight: 600; }
+nav { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 7rem), 1fr)); gap: .5rem; margin-top: 1.6rem; }
+nav a { border: 1px solid #c9d2c3; font-size: .95rem; padding-inline: .5rem; }
+nav span { color: #53694c; }
+a:focus-visible { outline: 3px solid #507435; outline-offset: 3px; }
+@media (hover: hover) {
+  .email:hover { background: #385d43; }
+  nav a:hover { background: #ecf1e6; border-color: #829478; }
 }
 
-.Main{
-    display: flex;
-    align-items: center;
-    flex-direction: column;
-    width: 350px;
-    height: 350px;
+@media (max-width: 47rem) {
+  .card { max-width: 36rem; grid-template-columns: minmax(0, 1fr); }
+  .portrait { height: clamp(9rem, 32vw, 14rem); background: #ced7bf; }
+  .portrait img {
+    inset: auto auto -1.6rem clamp(1.25rem, 5vw, 2rem);
+    width: clamp(7rem, 22vw, 10rem);
+    height: auto;
+    aspect-ratio: 1;
+    border: .3rem solid #fffef8;
+    border-radius: 50%;
+  }
+  article { padding: 2.6rem clamp(1.25rem, 5vw, 2rem) 1.5rem; }
 }
-
-.image
-{
-    margin-top: 20px;
-    width: 350px;
-    height: 400px;
-}
-
-.headings{
-    font-family: "Roboto Condensed", sans-serif;
-    text-align: center;
-}
-
-.heading3{
-    font-size: 32px;
-}
-
-.heading6{
-    color: #f28e47;
-    font-size: 18px;
-}
-
-.About p:nth-child(1) {
-    font-size: 33.5px;
-    font-family: "Roboto Condensed", sans-serif;
-}
-
-.About p:nth-child(2){
-    font-size: 15px;
-    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
-}
-
-.Interests p:nth-child(2){
-    font-size: 15px;
-    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
-}
-
-.Interests p:nth-child(1){
-    font-size: 33.5px;
-    font-family: "Roboto Condensed", sans-serif;
-}
-
-
-.Button {
-    border-radius: 0 0 20px 20px;
-    height: 56px;
-    margin-top: 10px;
-    width: 350px;
-    display: flex;
-    align-items: center;
-    justify-content: space-around;
-}
-
-.enclose{
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 50px;
-    height: 50px;
-}
-
-.enclose:hover{
-    animation: uplift 2s forwards;
-}
-
-@keyframes uplift{
-    0%{
-        transform: scale(1);
-    }
-
-    100%{
-        transform: scale(1.50);
-    }
-}
-
-.Mail-Button{
-    height: 40px;
-    width: 350px;
-    border: none;
-    border-radius: 10px;
-}
-
-.Mail-Button a{
-    display: flex;
-    flex-direction: row;
-    justify-content: center;
-}
-
-.Mail-Button a img{
-    width: 25px;
-    height: 25px;
-}
-
-.Mail-Button a p{
-    font-family: "Roboto Condensed", sans-serif;
-    color: black;
-    font-size: 20px;
-}
-
-.MailEnclose{
-    width: 80px;
-    justify-content: space-between;
-    display: flex;
-}
-
-@media (max-width: 768px) {
-    .fullContent {
-        width: 350px;
-        height: 740px;
-    }
-
-    .Main {
-        width: 300px;
-    }
-
-    .image {
-        width: 300px;
-        height: 350px;
-    }
-
-    .Button {
-        width: 350px;
-    }
-
-    .Mail-Button {
-        width: 300px;
-    }
-}
-
-@media (max-width: 480px) {
-    .fullContent {
-        width: 280px;
-        height: 640px;
-        margin-top: 5px;
-    }
-
-    .Main {
-        width: 250px;
-    }
-
-    .image {
-        width: 250px;
-        height: 300px;
-        margin-top: 15px;
-    }
-
-    .heading3 {
-        font-size: 24px;
-    }
-
-    .heading6 {
-        font-size: 14px;
-    }
-
-    .About p:nth-child(1),
-    .Interests p:nth-child(1) {
-        font-size: 24px;
-    }
-
-    .About p:nth-child(2),
-    .Interests p:nth-child(2) {
-        font-size: 13px;
-    }
-
-    .Button {
-        width: 280px;
-        height: 50px;
-    }
-
-    .Mail-Button {
-        width: 250px;
-        height: 36px;
-        border-radius: 8px;
-    }
-
-    .Mail-Button a p {
-        font-size: 16px;
-    }
-
-    .MailEnclose{
-        display: flex;
-        justify-content: space-around;
-        align-items: center;
-    }
+@media (max-width: 26rem) {
+  .email { display: flex; }
+  nav { grid-template-columns: 1fr; }
+  nav a { justify-content: space-between; padding-inline: 1rem; }
 }

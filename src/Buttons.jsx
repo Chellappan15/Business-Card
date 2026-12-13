@@ -6,7 +6,6 @@ export default function MailButton() {
 
 const profiles = [
   ["LinkedIn", "https://www.linkedin.com/in/chellappan-ramachandran-ba85a1257/"],
-  ["Instagram", "https://www.instagram.com/chellappan_05/"],
   ["GitHub", "https://github.com/Chellappan15"]
 ];
 

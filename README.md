@@ -7,7 +7,7 @@ The card includes a brief introduction, contact information, and interests.
 ### Features
 - **About Section**: A brief introduction about Chellappan R.
 - **Interests**: Highlights personal interests such as gaming, coding, and watching motorsports.
-- **Contact Information**: Includes email and links to LinkedIn, Instagram, and GitHub profiles.
+- **Contact Information**: Includes email and links to LinkedIn and GitHub profiles.
 
 ### Technologies Used
 - React and Vite
